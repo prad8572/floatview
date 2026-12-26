@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FloatView: Picture-in-Picture Extension</title>
+  <meta name="description" content="Watch videos in a floating Picture-in-Picture window while browsing with FloatView for Brave.">
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+  <main class="app">
+
+    <header class="header">
+      <div class="brand">
+        <div class="logo">
+          <img src="./icons/flotview_logo.png" alt="FloatView logo">
+        </div>
+        <div>
+          <h1>Float View</h1>
+          <p>YOUR VIDEO. YOUR SPACE.</p>
+        </div>
+      </div>
+
+      <div class="status-dot" title="Ready"></div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-icon">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="2.5" y="3" width="19" height="18" rx="3" stroke="currentColor" stroke-width="1.6" />
+          <rect x="11" y="11" width="8" height="7" rx="1.5" fill="#9B83FF" />
+        </svg>
+      </div>
+
+      <h2>Watch without limits.</h2>
+      <p>Keep your favourite videos floating above everything.</p>
+
+      <button id="activateBtn" class="primary-btn">
+        <span aria-hidden="true">&#9654;</span>
+        Activate PiP
+      </button>
+
+      <div id="message" class="message">
+        Ready to float
+      </div>
+    </section>
+
+    <section class="settings">
+      <div class="section-heading">
+        <span>QUICK SETTINGS</span>
+        <span class="settings-label">CUSTOMIZE</span>
+      </div>
+
+      <div class="setting-row">
+        <div class="setting-info">
+          <strong>Auto PiP</strong>
+          <small>Attempt PiP when switching tabs</small>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" id="autoPiP">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="shortcut">
+      <div>
+        <strong>Keyboard shortcut</strong>
+        <small>Toggle Picture-in-Picture</small>
+      </div>
+
+      <kbd>CTRL + SHIFT + Y</kbd>
+    </section>
+
+    <footer>
+      <span>FLOATVIEW v1.0.0</span>
+      <span>MADE FOR BRAVE</span>
+    </footer>
+
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
